@@ -80,6 +80,8 @@
 
 ### 📜  ERD
 
+![혼자서도잘해요리 - Chrome 2022-06-02 오후 8_46_46 (2)](https://user-images.githubusercontent.com/97969957/171622755-27889a89-0bbd-4bfa-acf6-d9be7c46d1cd.png)
+
 | 유저정보 | 자료형 |
 | --- | --- |
 | PK | Object |
